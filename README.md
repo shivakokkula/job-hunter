@@ -1,4 +1,4 @@
-# 🎯 Job Hunter Bot
+# Job Hunting Agent
 
 Automated remote job scraper + AI cover letter generator. Built for Shiva's remote job search.
 
